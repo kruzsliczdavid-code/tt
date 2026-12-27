@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Továbbítás…</title>
+<script>
+  // A TikTok Marketing API visszairányítását (auth_code, state) változatlanul továbbadja a Dokumentumőrnek.
+  // A cél rögzített, így más címre nem lehet vele továbbirányítani; az oldal semmit nem tárol és nem naplóz.
+  (function () {
+    var CEL = 'https://script.google.com/a/macros/szeretlekmagyarorszag.hu/s/AKfycbz5S2lCTEbHp6xKZ3WGbn-kaDQnQ5W-7OPLzRtIJ9YcFWmddUsWyUvsDPPDdJGcp7xYJw/exec';
+    var q = new URLSearchParams(location.search), ki = new URLSearchParams();
+    ['auth_code', 'code', 'state', 'error', 'error_description'].forEach(function (k) { if (q.has(k)) ki.set(k, q.get(k)); });
+    ki.set('forras', 'tiktok_ads');
+    location.replace(CEL + '?' + ki.toString());
+  })();
+</script>
+</head>
+<body style="font-family:Arial,sans-serif;margin:40px">
+<p>Továbbítás a Dokumentumőrbe…</p>
+</body>
+</html>
